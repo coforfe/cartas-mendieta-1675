@@ -1,0 +1,6 @@
+# Procedencia de los datos
+
+- **Cartas:** Biblioteca Nacional de España, Mss/2414 (tomo 7 de la correspondencia del duque de Villahermosa), n.º 88 (f. 267, 8-5-1675) y n.º 90 (f. 273, 4-7-1675). Visor https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3, imágenes 270-280. Vistas el 1-1-2027; no se ha descargado ninguna imagen. Licencia del registro (card?oid=0000010219): CC BY 4.0.
+- **Clave `condestable1675`** (Andrew Beling, Cyphersolver): archivos de `targets/condestable1675` leídos con la API de GitHub el 1-1-2027, del commit 82c0fe30f89aa3023111a4495e0650a58940ec44 (27-12-2026). Copia en `datos/ajenos/condestable1675/` (no va a git).
+- **Lectura de Beling de 2414n073** (`targets/condestable1675/reading/2414n073_reading_keyv9.md`, mismo commit 82c0fe3), leída con la API de GitHub el 1-1-2027 para el control positivo de `analisis/prueba_control.py`: 5.034 bytes, SHA-256 efb55fb7a422d1e23742f2b8f284929bfe58d9644c8440264bcfc36ef64ae70f. Copia en `datos/ajenos/condestable1675/reading/` (no va a git).
+- SHA-256 de las copias usadas: `verification/key_v9d.tsv` bf0978532e5337d75bbdb0470367c8d65d28cec0310a1ac2ca9420bb3745f3f2; `reading/2414n089_reading_keyv9.md` 79e01e7019940f6f9c5575d595e0e5e98f4942f759423825df39d3e842f75daf.

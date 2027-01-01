@@ -1,0 +1,119 @@
+# Carta de don José de Mendieta al duque de Villahermosa (inferido), Madrid, 8-5-1675. BNE Mss/2414 n.º 88, ff. 267r-269r (visor, tomo 7, imágenes 270 R a 272 R).
+# Salida literal de la clave v9d (Andrew Beling), signo a signo, con transcripcion/decisiones.tsv aplicado.
+# renglón	signos copiados	texto que da la clave ([x?] = valor de un signo dudoso; [?] = signo sin valor en la clave)
+f267r.01	«Ex.mo S.r»	«Ex.mo S.r»
+f267r.02	«Señor. Por el papel del S.r D.n Antonio»	«Señor. Por el papel del S.r D.n Antonio»
+f267r.03	«de S.n Juan (que original remití a V.E.»	«de S.n Juan (que original remití a V.E.»
+f267r.04	«el Correo passado) reconocerá V.E.»	«el Correo passado) reconocerá V.E.»
+f267r.05	#sbar? ar y er x an y «que quedaban»	[·?]lasletras«que quedaban»
+f267r.06	«pendientes para que fuessen con la»	«pendientes para que fuessen con la»
+f267r.07	«Carta de oy» l? f od 5 ar 36 «18»	«Carta de oy»[e?]quesonlade«18»
+f267r.08	ip 3 et 44 38 y 17 44 25 7	milescudosacump
+f267r.09	ir ip eb 78 36 or y «60» ip 3	limientodelos«60»mil
+f267r.10	sg_theta 66 7 in 5 42 em 36 6 an	paraelprincipedeora
+f267r.11	5 46 ar 36 «85» ip 3 sg_theta 37 al	ngelade«85»milparadina
+f267r.12	ap z 40 v ar 36 «50» ip 3 et	marcaylade«50»miles
+f267r.13	44 38 y sg_theta 87 f 78 35 y ib	cudosparaholandesesquetodasin
+f267r.14	om z 75 c «153» ip 3 et 44	portan«153»milescu
+f267r.15	38 y t? y «haviendo solicitado»	dos[·?]s«haviendo solicitado»
+f267r.16	«su remision todos estos dias con=»	«su remision todos estos dias con=»
+f267r.17	«curri anoche en casa del Presid.te»	«curri anoche en casa del Presid.te»
+f267r.18	«de Hazienda, y me dio palabra»	«de Hazienda, y me dio palabra»
+f267r.19	«como D.n Pedro Gil de Alfaro»	«como D.n Pedro Gil de Alfaro»
+f267r.20	«de que» 43 5 ar y 40 z 75 y 36	«de que»conlascartasde
+f267r.21	6 v 57 in 17 er x an 36 «200»	oyhirialetrade«200»
+f267r.22	ip 3	mil
+f267v.01	et 44 38 y eb 66 43 en y…	escudosenelcore[s?]
+f267v.02	om 5 37 eb 76 36 22 a…	pondientedef[p?]
+f267v.03	5 42 y 43 41? 5 75 il, «que»	ncisco[ce?]ntani«que»
+f267v.04	«olgaré sea assi para que se logr[en]»	«olgaré sea assi para que se logr[en]»
+f267v.05	«mis passos.»	«mis passos.»
+f267v.06	«El Condestable mi S.r me ha»	«El Condestable mi S.r me ha»
+f267v.07	«(ase)gurado» 55 51 9 52 y 7…	«(ase)gurado»haueruis[p?]
+f267v.08	eb ar 74 5 75 28 ol 10 u…	enlaiuntaunos[e?]
+f267v.09	31 19 78 y 7 on 5 78 y f…	fectosprontos[que?]
+f267v.10	ed um 21 36 5 76 er 9 uy 3…	sepuedentelerpor[l?]
+f267v.11	el on eb 75 18 ar 36 «400»^f …	neroentablade«400»[?][?]
+f267v.12	3 en 17 er y 36 17 6. 63…	lrealesdeao[cho?]
+f267v.13	51? el 32 42 17 38 y v 1…	[ue?]neficiadosy[mu?]
+f267v.14	ed 49 an 38 y uy 66 tres…	seguradosporel[conde?]
+f267v.15	ep 36 3 e ib uj et 75 …	medellinporesta[?]
+f267v.16	5 77 35 20 ed 17 36 eb …	ntidadseadeen[?]
+f267v.17	en 45 9 65 7 en id 36 5 7…	regaralpresiden[p?]
+f267v.18	36 89 y eb 17 6 22 en 4…	dehaziendasenaofre[m?]
+f267v.19	38 43 5 21 uy 44 18 in 9…	doconeporcubri[r?]
+f267v.20	eb 76 an ep 5 76 66 17…	enteramenteel[a?]
+f267v.21	eb 78 36 et 76 f ol sg_theta 4…	entodeestequenopara[m?]
+f267v.22	id 5 6 x? an 17 7 z? 40…	sino[t?]raap[r?][ca?]
+f267v.23	ob l? et 78 et 75 en ud 66 7…	on[e?]estoestaresuel[p?]
+f267v.24	ac v 65 tros 36 66 tres et 7…	yayalcuydadodeelcondees[p?]
+f267v.25	18 er ip ed ol 9 17 om ac 7…	blemisenorapoya[p?]
+f268r.01	t? 43 c f 36 53 19 en 56 9,	[·?]conquedeuocreher
+f268r.02	ol 55 18 an eb 21 3 e 6	nohabraenello
+f268r.03	30 er 5 42 17 tt? y? «para»	falencia[?][s?]«para»
+f268r.04	«mis diligencias lo pueden»	«mis diligencias lo pueden»
+f268r.05	«adelantar, no descansaré ning.º»	«adelantar, no descansaré ning.º»
+f268r.06	«En la Relacion, que puse en»	«En la Relacion, que puse en»
+f268r.07	«manos de V.E. el Correo pass[ado]»	«manos de V.E. el Correo pass[ado]»
+f268r.08	36 or 10 17 id eb 78 y. 36	delosasientosde
+f268r.09	7 on 52 id ob et 3 66 17	prouisioneslela
+f268r.10	ol 36 «1674». f 3 e 21 45.	node«1674»quellega
+f268r.11	5 ar y am 45 y 55 y 75	nlaspagashasta
+f268r.12	74 il 6 36 et 76 7 en ed	iuniodeesteprese
+f268r.13	5 76 56 en am an 38 f ed^f	ntehereparadoquese
+f268r.14	et 75 c^f 36 52 eb 38 3 42?	estandeuiendol[ci?]
+f268r.15	ip 3 666? et 44 38 10 v 55	mil[?]escudosyha
+f268r.16	52 eb 38 56 63 37 ir 46 5	uiendohechodiligen
+f268r.17	42 17 36 ad 51 z id 36	ciadesauerside
+f268r.18	et 75 40 5 77 35 20 et 75	estacantidadesta
+f268r.19	c 44 52 l? z 78 y or y	ncuui[e?]rtoslos
+f268r.20	17 ed 5 77 10 75 y 36 17 y	asentistasdeas
+f268r.21	«me han asegurado» t? 66 7	«me han asegurado»[·?]elp
+f268r.22	en id 36 5 76 36 89 14	residentedehazienday
+f268r.23	ud ed 19 en 75 in 6 et 75.	susecretarioesta
+f268r.24	or	lo
+f268v.01	ac eb 76 an ep 5 76 43.	yaenteramenteco
+f268v.02	5 f am en 41 ed er y	nquepareceseles
+f268v.03	36 51 em 37 9 17 ud 4…	deuepedirasu[m?]
+f268v.04	43 en y om 5 37 eb 76	corespondiente
+f268v.05	y eb ab 51 en y et 75…	senanuereses[ta?]
+f268v.06	ad 77 y 30 19 42 ob 6.	satisfacciono
+f268v.07	ib 10 11 un ep c 78 y	instrumentos
+f268v.08	50 y 75 c 76 y uy 38 5 3…	uastantespordon[l?]
+f268v.09	43 5 y 76 ol et 75 c ad	constenoestansa
+f268v.10	77 y 31 62 y um et 43 …	tisfechispuesco[?]
+f268v.11	21 3 e ot om 20 en od	ellospodreso
+f268v.12	ir 42 75 z 17 y 66 21…	licitarasel[e?]
+f268v.13	31 19 78 36 et 75 40 5 77	fectodeestacanti
+f268v.14	35 20 t? «en que V.E. man[dará]»	dad[·?]«en que V.E. man[dará]»
+f268v.15	«dará se me adbierta lo que»	«dará se me adbierta lo que»
+f268v.16	«combiniere.»	«combiniere.»
+f268v.17	«No puedo omitir el decir a» l? …	«No puedo omitir el decir a»[e?][?]
+f268v.18	ar 43 5 7 ar 41 5 42 …	laconplacenci[?]
+f268v.19	f en 43 ol ol r 43 eb 6…	querecononozcoen[o?]
+f268v.20	tres et 75 18 er ip ed ol	condeestablemiseno
+f268v.21	z 36 51 9 or y nen 10 3…	rdeuerlosdespachos[l?]
+f268v.22	y 44 z od y v 37 y om…	scursosydis[po?]
+f268v.23	id X? ob et 36 120 v or…	si[?]onesdeuey[lo?]
+f269r.01	t? 52 eb f am en 41 5 eb e.	[·?]uienqueparecenenl
+f269r.02	66 tres «y aseguro a V.E.»	elconde«y aseguro a V.E.»
+f269r.03	«que está» 66 tres et 75 18	«que está»elcondeestab
+f269r.04	er ip ed ol z. «con la m.or»	lemisenor«con la m.or»
+f269r.05	«estimacion que puedo ponderar»	«estimacion que puedo ponderar»
+f269r.06	«del gran celo y applicacion»	«del gran celo y applicacion»
+f269r.07	«de V.E. y con toda satisfaccion»	«de V.E. y con toda satisfaccion»
+f269r.08	3 ar 19 ar in 35 20 14	llaclaridady
+f269r.09	op 38 43 c f 120. en 7	modoconqueuerep
+f269r.10	en ed c 75 ud et 75 38	resentasuestado
+f269r.11	14 id 43 op 10 120. 37	ysicomosuedi
+f269r.12	41 ed 59 52 21 an 21	cesehuuierae
+f269r.13	13 em in ep 5 75 38 et	xperimentadoes
+f269r.14	78 eb or am ad 38 up	toenlopasadomu
+f269r.15	v 37 31 en c 76 er 79 52	ydiferenteletuui
+f269r.16	21 an op 10 6 v um et 59	eramosoypueshu
+f269r.17	53 ap oc er 10 ep 37 ot v 37	uomayolesmediosydi
+f269r.18	om id X? ob et sg_theta 2 3 e 6. e.	posi[?]onespararllol
+f269r.19	«Gu.e Dios a V.E. como he menester.»	«Gu.e Dios a V.E. como he menester.»
+f269r.20	«Madrid 8 de Mayo 1675»	«Madrid 8 de Mayo 1675»
+f269r.21	«Señor B.L.P. de V.E.»	«Señor B.L.P. de V.E.»
+f269r.22	«Joseph de Mendieta»	«Joseph de Mendieta»

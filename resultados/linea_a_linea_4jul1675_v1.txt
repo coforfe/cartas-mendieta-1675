@@ -1,0 +1,522 @@
+# Carta de don José de Mendieta al duque de Villahermosa (inferido), Madrid, 4-7-1675. BNE Mss/2414 n.º 90, ff. 273r-276v (visor, tomo 7, imágenes 276 R a 280 L).
+# Renglón a renglón: signos copiados | salida literal de la clave v9d | lectura.
+f273r.01
+  signos:  «Ex.mo S.r»
+  clave:   «Ex.mo S.r»
+  lectura: «Ex.mo S.r»
+f273r.02
+  signos:  «Señor. Luego que recivi la carta de V.E.»
+  clave:   «Señor. Luego que recivi la carta de V.E.»
+  lectura: «Señor. Luego que recivi la carta de V.E.»
+f273r.03
+  signos:  «de 12 del passado, y la copia»
+  clave:   «de 12 del passado, y la copia»
+  lectura: «de 12 del passado, y la copia»
+f273r.04
+  signos:  «de lo que V.E. escrive» sg_dbar? 65 7
+  clave:   «de lo que V.E. escrive»[·?]alp
+  lectura: «de lo que V.E. escrive» ⟨·?⟩ al p-
+f273r.05
+  signos:  en id 36 5 76 36 89 en f
+  clave:   residentedehaziendareque
+  lectura: residente de Hazienda [re] que
+f273r.06
+  signos:  7 en ed c 76 65 3^a tres et
+  clave:   presenteallcondees
+  lectura: presente al ⟨?⟩ Condees-
+f273r.07
+  signos:  75 18 er ip ed ol 9 66 et
+  clave:   tablemisenoreles
+  lectura: table mi señor el es-
+f273r.08
+  signos:  75 38 75 c ar 10 77 op od
+  clave:   tadotanlastimoso
+  lectura: tado tan lastimoso
+f273r.09
+  signos:  eb f 120 ed 55 uuy 50 36
+  clave:   enqueuesehallauade
+  lectura: en que V.E. se halla [va] de
+f273r.10
+  signos:  ep 37 et sg_theta om 36 9 ed ap
+  clave:   mediesparapodersema
+  lectura: [medios] para poderse ma-
+f273r.11
+  signos:  c 76 el 9 eb 40 c am al^a
+  clave:   ntenerencanpana
+  lectura: ntener en canpaña
+f273r.12
+  signos:  v p id y 77 9 17 75 c 75
+  clave:   yasistiratanta
+  lectura: y asistir a tanta
+f273r.13
+  signos:  ib ep c id 35 2? 36 45 y 78
+  clave:   inmensida[r?]degasto
+  lectura: [inmensidad] de gasto-
+f273r.14
+  signos:  10 43 op 77 eb X2? 120 od
+  clave:   scomotien[?]ueso
+  lectura: s como [tiene] V.E. so-
+f273r.15
+  signos:  18 en ud y 58 d 18 on 10
+  clave:   bresusombros
+  lectura: bre sus ombros
+f273r.16
+  signos:  v f ol 56 an ed 9 52 42
+  clave:   yquenoheraseruici
+  lectura: y que no hera servici-
+f273r.17
+  signos:  58? 6 36 66 en v f sg_theta ot um
+  clave:   [o?]odeelreyqueparaospu
+  lectura: [o] de el rey que para [...] pú-
+f273r.18
+  signos:  18 ir 43 z in X2? ed 7 55 52
+  clave:   blicorri[?]sephaui
+  lectura: blico [... 2] haví-
+f273r.19
+  signos:  ab eb 52 17 38 17 120 ub
+  clave:   anenuiadoaueun
+  lectura: an enviado a V.E. un
+f273r.20
+  signos:  ip 3 e ob v «600»^f ip X2? … 38 y?
+  clave:   millony«600»[?]mi[?][?]do[s?]
+  lectura: millón y «600» [mil] [escudos]
+f273v.01
+  signos:  P? ix 44 ab 38 78 35 10 at …
+  clave:   [?]licuandotodasas[?]
+  lectura: ⟨?⟩ [liquidando] todas [aque-
+f273v.02
+  signos:  y er x an y 55 52 ab …
+  clave:   sletrashauian[?]
+  lectura: s] letras havían ⟨?⟩
+f273v.03
+  signos:  ad ir 38 ib 42 X2 z 75 y
+  clave:   salidoinci[?]rtas
+  lectura: salido [inciertas]
+f273v.04
+  signos:  f oc ol ed c 77 p f …
+  clave:   queyonosentiaque[?]
+  lectura: que yo no sentía que ⟨?⟩
+f273v.05
+  signos:  eb et 78 ep eb 45 al^a e…
+  clave:   enestomeengana[l?]
+  lectura: en esto me [engañase]
+f273v.06
+  signos:  66 7 en id 36 5 76 36 …
+  clave:   elpresidentede[?]
+  lectura: el presidente de ⟨?⟩
+f273v.07
+  signos:  id ol f eb 45 al^a ed 6…
+  clave:   sinoqueenganase[o?]
+  lectura: sino que engañase [el]
+f273v.08
+  signos:  en v, 17 120, 17 ar 74…
+  clave:   reyaueala[iu?]
+  lectura: rey, a V.E., a la [jun-
+f273v.09
+  signos:  75, 65 tris 36 et 75 3…
+  clave:   taalconseiodeesta[l?]
+  lectura: ta], al Consejo de [Estado]
+f273v.10
+  signos:  v uy 43 c id 47 eb 76 …
+  clave:   yporconsigiente[?]
+  lectura: y por consigiente ⟨?⟩
+f273v.11
+  signos:  ed 9 52 42 6 36 66 en …
+  clave:   seruiciodeelre[?]
+  lectura: servicio de el [rey]
+f273v.12
+  signos:  f 56 an od 18 en y …
+  clave:   queherasobres[?]
+  lectura: que hera sobre [...]
+f273v.13
+  signos:  en 40 57 p 78 38 t ar …
+  clave:   recahiatodola[?]
+  lectura: recahía todo la ⟨?⟩
+f273v.14
+  signos:  ip 10 ap ib id u 17 42…
+  clave:   mismainsiea[ci?]
+  lectura: misma [insinuación]
+f273v.15
+  signos:  57 41 p 20: em 20 on? …
+  clave:   hiceaDonped[ro?][?]
+  lectura: hice a Don [Pedro] ⟨?⟩
+f273v.16
+  signos:  43 or ap f 78 35 52 p …
+  clave:   colomaquetodauia[?]
+  lectura: Coloma que todavía ⟨?⟩
+f273v.17
+  signos:  ed 55 52 ab um et 78 e…
+  clave:   sehauianpuesto[l?]
+  lectura: se havían puesto [en]
+f273v.18
+  signos:  19 ar on or y nen 10 3…
+  clave:   clarolosdespachos[l?]
+  lectura: claro los despachos [de]
+f273v.19
+  signos:  120 v 52 eb 38 ar 43 …
+  clave:   ueyuiendolaco[?]
+  lectura: V.E. y viendo la [co-
+f273v.20
+  signos:  p 36 or f 120 et m in …
+  clave:   adeloqueueescri[?]
+  lectura: pia] de lo que V.E. [escrive]
+f273v.21
+  signos:  65 7 en id 36 5 76 ed …
+  clave:   alpresidentese[?]
+  lectura: al presidente se [la-
+f273v.22
+  signos:  ep c 78 up 63 43 c am 3…
+  clave:   mentomuchoconpa[l?]
+  lectura: mentó] mucho [compa-
+f273v.23
+  signos:  42 eb 38 ed 36 or f et 7…
+  clave:   ciendosedeloquees[p?]
+  lectura: deciéndose] de lo que [está]
+f274r.01
+  signos:  t? ud 41 37 eb 38 43 c ar…
+  clave:   [·?]sucediendocon[la?]
+  lectura: ⟨·?⟩ sucediendo con [la-
+f274r.02
+  signos:  y er x an y tt? 37 71 er
+  clave:   sletras[?]dixele
+  lectura: s] letras ⟨?⟩ díxele-
+f274r.03
+  signos:  y 43 op 17 46 5 76 36 120
+  clave:   scomoagentedeue
+  lectura: s como agente de V.E.
+f274r.04
+  signos:  ol om 37 17 36 70 9 36
+  clave:   nopodiadexarde
+  lectura: no podía dexar de
+f274r.05
+  signos:  ud 7 ir 40 9 er en 42 52
+  clave:   suplicarlereciui
+  lectura: suplicarle recivi-
+f274r.06
+  signos:  21 ed ar 43 im 17 sg_theta ap
+  clave:   eselacopiaparama
+  lectura: ese la copia para ma-
+f274r.07
+  signos:  il 31 y 75 9 ar eb 66 43
+  clave:   nifestarlaenelco
+  lectura: nifestarla en el co-
+f274r.08
+  signos:  5 ed 73 36 et 75 38: f 38
+  clave:   nseiodeestadoquedo
+  lectura: nsejo de Estado: quedó-
+f274r.09
+  signos:  ed 43 c l? uuy v ep 6 22
+  clave:   secon[e?]llaymeof
+  lectura: se con [ella] y me of-
+f274r.10
+  signos:  en 42 6 ar er l? in p 17
+  clave:   reciolale[e?]riaa
+  lectura: reció la [leería] a
+f274r.11
+  signos:  ar er x an eb 66 tris sg_dbar? t?
+  clave:   laletraenelconseio[·?][·?]
+  lectura: la letra en el Consejo ⟨·?⟩ ⟨·?⟩
+f274r.12
+  signos:  75 25 52 eb et 79 51 43
+  clave:   tamuienestuueco
+  lectura: tamvién estuve co-
+f274r.13
+  signos:  c 66 7 en id 36 5 76 14
+  clave:   nelpresidentey
+  lectura: n el presidente y
+f274r.14
+  signos:  er 37 71 or ip y op, 17
+  clave:   ledixelomismoa
+  lectura: le dixe lo mismo, a-
+f274r.15
+  signos:  at 37 eb 38 f ol om 37
+  clave:   asdiendoquenopodi
+  lectura: [ñadiendo] que no podí-
+f274r.16
+  signos:  17 36 70 9 36 35 9 44 eb
+  clave:   adexardedarcuen
+  lectura: a dexar de dar cuen-
+f274r.17
+  signos:  75 p 78 38 y et 78 y ed
+  clave:   taatodosestosse
+  lectura: ta a todos estos se-
+f274r.18
+  signos:  ol en 10 36 or f 120 eb
+  clave:   noresdeloqueueen
+  lectura: ñores de lo que V.E. en-
+f274r.19
+  signos:  m in 52 17 v f 70 z ep
+  clave:   criuiayquexarme
+  lectura: [crivía] y quexarme
+f274r.20
+  signos:  36 ud sg_bigD? t? 43 c 41 37 6 ep
+  clave:   desu[·?][·?]concediome
+  lectura: de su [...] ⟨·?⟩ concedióme
+f274r.21
+  signos:  ar an ar^? 42 ob^? 15 ob 36
+  clave:   lara[la?]ci[on?]zonde
+  lectura: la [razón] de
+f274r.22
+  signos:  120 v eb ip 7 en ed 5 42 p
+  clave:   ueyenmipresencia
+  lectura: V.E. y en mi presencia
+f274r.23
+  signos:  37 6 «200»? sg_theta om … z? 7 en od
+  clave:   dio«200»parapo[?][r?]preso
+  lectura: dió «200» para [...] [pres-
+f274v.01
+  signos:  8? p 20: 17 or l? od 36 …
+  clave:   [q?]aDonalo[e?]sode[?]
+  lectura: to] a Don [Alonso] de ⟨?⟩
+f274v.02
+  signos:  17 47? ar z on 5 38 5 4…
+  clave:   a[gi?]larrondon[m?]
+  lectura: [Agilarrondo] ⟨?⟩
+f274v.03
+  signos:  op ol l? 71 44 75 on c…
+  clave:   mono[e?]xecutaro[n?]
+  lectura: [como] no [executaron]
+f274v.04
+  signos:  55 56 63 et 78 up 63 …
+  clave:   hahechoestomucho[?]
+  lectura: ha hecho esto mucho ⟨?⟩
+f274v.05
+  signos:  v 38; uuy op ed eb ar 79?…
+  clave:   ydollamoseenla[?]
+  lectura: [ruido]; llamóse en la [jun-
+f274v.06
+  signos:  5 75 65 a en id 36 c 7…
+  clave:   ntaalpresiden[p?]
+  lectura: ta] al [presidente]
+f274v.07
+  signos:  v 55 52 eb 38 er ap il …
+  clave:   yhauiendolemani[?]
+  lectura: y haviéndole [mani-
+f274v.08
+  signos:  y 75 38 or f 120 et m in…
+  clave:   stadoloqueueesc[ri?]
+  lectura: festado] lo que V.E. [escri-
+f274v.09
+  signos:  51 od 18 en ar y er x…
+  clave:   uesobrelasle[t?]
+  lectura: ve] sobre las [le-
+f274v.10
+  signos:  an y v 30 e 75 36 ep 3…
+  clave:   rasyfaltademe[l?]
+  lectura: tras] y falta de [me-
+f274v.11
+  signos:  ot en ud 3 78 36 et 75 3…
+  clave:   osresultodeesta[l?]
+  lectura: dios] resultó de esta [di-
+f274v.12
+  signos:  ir 46 5 42 17 55 51 9 ed …
+  clave:   ligenciahauerse[?]
+  lectura: ligencia] haverse ⟨?⟩
+f274v.13
+  signos:  17 74 y 75 38 p ec 9 4…
+  clave:   aiustadoayer[m?]
+  lectura: ajustado ayer [con]
+f274v.14
+  signos:  ar 40 ad 36 2? eb 75 2…
+  clave:   lacasade[r?]enta[r?]
+  lectura: la casa de [... 2]
+f274v.15
+  signos:  38 y ip 3 et 44 38 10 …
+  clave:   dosmilescudos[?]
+  lectura: dos mil escudos ⟨?⟩
+f274v.16
+  signos:  ed it am 45 y 4? ac y …
+  clave:   seispagas[m?]yas[?]
+  lectura: seis pagas [...] ⟨?⟩
+f274v.17
+  signos:  x an y 50 c 43 l? et 76 u…
+  clave:   trasuanco[e?]este[e?]
+  lectura: [otras] van [con] este ⟨?⟩
+f274v.18
+  signos:  v ed 17 36 76 il 38 5…
+  clave:   yseadetenido[n?]
+  lectura: y se a detenido ⟨?⟩
+f274v.19
+  signos:  y 75 6 v uy et 75 an 15…
+  clave:   staoyporestara[z?]
+  lectura: [hasta] oy por esta [razón]
+f274v.20
+  signos:  sg_dbar? ac 51 6 ed ol z …
+  clave:   [·?]yaueosenor[?]
+  lectura: ⟨·?⟩ ya veo, señor ⟨?⟩
+f274v.21
+  signos:  or y eb em ol y 36 120…
+  clave:   losenpenosde[ue?]
+  lectura: los enpeños de [V.E.]
+f274v.22
+  signos:  v sg_theta 75 5 78 43 op ed 6 …
+  clave:   yparatantocomoseo[?]
+  lectura: y para tanto como se [o-
+f274v.23
+  signos:  en 41. eb 28 al 40 25 a…
+  clave:   receenunacam[p?]
+  lectura: frece] en una [campa-
+f274v.24
+  signos:  al^a v ol^? x? y up 36 y 4…
+  clave:   nay[no?][t?]smudes[m?]
+  lectura: ña] y [no] [... 2]
+f276r.01
+  signos:  t? f 6 44 en c ol et al
+  clave:   [·?]queocurennoesna
+  lectura: ⟨·?⟩ que ocuren no es na-
+f276r.02
+  signos:  35 et 78 em on 17 ed
+  clave:   daestoperoase
+  lectura: da esto pero ase-
+f276r.03
+  signos:  49 on p 120 f et 75 z
+  clave:   guroauequeestar
+  lectura: guro a V.E. que [estar-
+f276r.04
+  signos:  5 et x en 63 78 38 v
+  clave:   nestrechotodoy
+  lectura: n] estrecho todo y
+f276r.05
+  signos:  ed am 36 41 5 75 5 78 10
+  clave:   sepadecentantos
+  lectura: se padecen tantos
+f276r.06
+  signos:  p 58 48 y 44 ab 78 ol
+  clave:   aogoscuantono
+  lectura: aogos cuanto no
+f276r.07
+  signos:  et om id 18 er em c 36
+  clave:   esposiblepende
+  lectura: es posible [pende-
+f276r.08
+  signos:  an z um et id eb 38 7
+  clave:   rarpuessiendop
+  lectura: rar] pues siendo p-
+f276r.09
+  signos:  en 42 od 17 ub 77 eb om t?
+  clave:   recisoauntienpo[·?]
+  lectura: reciso a un tienpo ⟨·?⟩
+f276r.10
+  signos:  p id y 77 9 p 120, p 40
+  clave:   asistiraueaca
+  lectura: asistir a V.E., a Ca-
+f276r.11
+  signos:  75 ur al, 17 ep 42 al,
+  clave:   talunaamecina
+  lectura: taluña, a Mecina
+f276r.12
+  signos:  v 65 45 10 78 75 c 43 5
+  clave:   yalgastotancon
+  lectura: y al gasto tan con-
+f276r.13
+  signos:  id 36 an 26 er 36 ar 40
+  clave:   siderabledelaca
+  lectura: siderable de la ca-
+f276r.14
+  signos:  ad 36 66 en v ed 55 58.
+  clave:   sadeelreysehao
+  lectura: sa de el rey se ha o-
+f276r.15
+  signos:  24 en 42 38 p 58 an 6 x
+  clave:   frecidoaoraot
+  lectura: frecido aora ot-
+f276r.16
+  signos:  on ul l 53 45 y 78 43 5
+  clave:   ronueuogastocon
+  lectura: ro nuevo gasto con
+f276r.17
+  signos:  66 id 77 6 36 58 an 5 17
+  clave:   elsitiodeorana
+  lectura: el sitio de Orán a
+f276r.18
+  signos:  f 17 44 37 9 t? ud 7 ir
+  clave:   queacudir[·?]supli
+  lectura: que acudir ⟨·?⟩ supli-
+f276r.19
+  signos:  43 p 120 m en p f eb et
+  clave:   coauecreaqueenes
+  lectura: co a V.E. crea que en es-
+f276r.20
+  signos:  76 um c 78. 36 ar bon ol
+  clave:   tepuntodelaasistenciasno
+  lectura: te punto de la [asistencia] no
+f276r.21
+  signos:  6 ip 78 am od il 37 ir 46
+  clave:   omitopasonidilige
+  lectura: omito paso ni dilige-
+f276r.22
+  signos:  5 42 p f um 21 35 43 c 39
+  clave:   nciaquepuedacondu
+  lectura: ncia que pueda condu-
+f276r.23
+  signos:  42 9. 66? ed? 9 52 42 6 36 120.
+  clave:   cir[el?][se?]ruiciodeue
+  lectura: cir [el] [servicio] de V.E.
+f276v.01
+  signos:  X3? v um l 38 p ed 49 an …
+  clave:   [?]ypuedoasegura[?]
+  lectura: ⟨?⟩ y puedo [asegurar]
+f276v.02
+  signos:  43 5 78 35 51 9 35 20 …
+  clave:   contodauerdad[?]
+  lectura: con toda verdad ⟨?⟩
+f276v.03
+  signos:  eb et 75 94 ol 77 eb 2…
+  clave:   enestamaterianotien[r?]
+  lectura: en esta materia no [tiene]
+f276v.04
+  signos:  20: em 20 on 43 or ap…
+  clave:   Donpedrocolo[ma?]
+  lectura: Don Pedro [Coloma]
+f276v.05
+  signos:  ap y ab 77 42 am 35 y
+  clave:   masanticipadas
+  lectura: más anticipadas
+f276v.06
+  signos:  y ol 77 42 at f oc. t? sg_dbar? 1…
+  clave:   snoticiasqueyo[·?][·?][mu?]
+  lectura: [noticias] que yo ⟨·?⟩ ⟨·?⟩ ⟨?⟩
+f276v.07
+  signos:  «Mucho se ha estimado aquí la»
+  clave:   «Mucho se ha estimado aquí la»
+  lectura: «Mucho se ha estimado aquí la»
+f276v.08
+  signos:  «ress.on [resolución, abreviada] de V.E. en ponerse»
+  clave:   «ress.on [resolución, abreviada] de V.E. en ponerse»
+  lectura: «ress.on [resolución, abreviada] de V.E. en ponerse»
+f276v.09
+  signos:  «en Campaña, y se espera»
+  clave:   «en Campaña, y se espera»
+  lectura: «en Campaña, y se espera»
+f276v.10
+  signos:  «la ha de tener V.E. mui feli[z…]»
+  clave:   «la ha de tener V.E. mui feli[z…]»
+  lectura: «la ha de tener V.E. mui feli[z…]»
+f276v.11
+  signos:  «Dios se la dé a V.E. con mu[chos]»
+  clave:   «Dios se la dé a V.E. con mu[chos]»
+  lectura: «Dios se la dé a V.E. con mu[chos]»
+f276v.12
+  signos:  «dichossos sucessos, y los dilatad[os]»
+  clave:   «dichossos sucessos, y los dilatad[os]»
+  lectura: «dichossos sucessos, y los dilatad[os]»
+f276v.13
+  signos:  «años de vida que puede, y yo»
+  clave:   «años de vida que puede, y yo»
+  lectura: «años de vida que puede, y yo»
+f276v.14
+  signos:  «he menester. Madrid 4 de Julio [año en el pliegue]»
+  clave:   «he menester. Madrid 4 de Julio [año en el pliegue]»
+  lectura: «he menester. Madrid 4 de Julio [año en el pliegue]»
+f276v.15
+  signos:  «Ex.mo S.r»
+  clave:   «Ex.mo S.r»
+  lectura: «Ex.mo S.r»
+f276v.16
+  signos:  «Señor B.L.P. de V.E.»
+  clave:   «Señor B.L.P. de V.E.»
+  lectura: «Señor B.L.P. de V.E.»
+f276v.17
+  signos:  «Joseph de Mendieta»
+  clave:   «Joseph de Mendieta»
+  lectura: «Joseph de Mendieta»

@@ -1,0 +1,7 @@
+Prueba de control de la clave v9d (condestable1675, Andrew Beling, commit 82c0fe3) en las cartas de Mendieta.
+Modelo de trigramas: 2310 letras (lectura de Beling de 2414n089 + claro de las dos cartas); alfabeto 25.
+Clases barajadas: codigo 36, letra 22, numero 112, par 71; signos con barra fijos.
+Control positivo, lectura de Beling de 2414n073 (fuera del modelo): -3.787 bits por letra
+
+8may1675: 1225 letras de salida; clave real -3.739; 200 barajadas: mediana -4.308, máxima -4.032; barajadas con puntuación igual o mayor que la real: 0
+4jul1675: 1660 letras de salida; clave real -3.823; 200 barajadas: mediana -4.302, máxima -4.058; barajadas con puntuación igual o mayor que la real: 0
