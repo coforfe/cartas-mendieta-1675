@@ -64,10 +64,10 @@
   ]
  },
  "4jul1675": {
-  "palabras": 421,
-  "leidas": 348,
-  "huecos": 73,
-  "proporcion_leida": 0.8266,
+  "palabras": 420,
+  "leidas": 350,
+  "huecos": 70,
+  "proporcion_leida": 0.8333,
   "renglones_cifrados": 116,
   "huecos_detalle": [
    "[re]",
@@ -105,8 +105,7 @@
    "en[crivía]",
    "[...]",
    "[razón]",
-   "[...]",
-   "[presto]",
+   "[poner]",
    "[Alonso]",
    "[Agilarrondo]",
    "[como]",
@@ -120,7 +119,6 @@
    "[medios]",
    "[diligencia]",
    "[con]",
-   "[... 2]",
    "[...]",
    "[otras]",
    "[con]",
@@ -143,9 +141,9 @@
   ]
  },
  "total": {
-  "palabras": 710,
-  "leidas": 580,
-  "huecos": 130,
-  "proporcion_leida": 0.8169
+  "palabras": 709,
+  "leidas": 582,
+  "huecos": 127,
+  "proporcion_leida": 0.8209
  }
 }

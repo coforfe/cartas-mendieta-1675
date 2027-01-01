@@ -66,8 +66,8 @@ f274r.19	m in 52 17 v f 70 z ep	criuiayquexarme
 f274r.20	36 ud sg_bigD? t? 43 c 41 37 6 ep	desu[·?][·?]concediome
 f274r.21	ar an ar^? 42 ob^? 15 ob 36	lara[la?]ci[on?]zonde
 f274r.22	120 v eb ip 7 en ed 5 42 p	ueyenmipresencia
-f274r.23	37 6 «200»? sg_theta om … z? 7 en od	dio«200»parapo[?][r?]preso
-f274v.01	8? p 20: 17 or l? od 36 …	[q?]aDonalo[e?]sode[?]
+f274r.23	37 6 «200»? sg_theta om el? z? 7 en od	dio«200»parapo[ne?][r?]preso
+f274v.01	~8 p 20: 17 or l? od 36 …	[?]aDonalo[e?]sode[?]
 f274v.02	17 47? ar z on 5 38 5 4…	a[gi?]larrondon[m?]
 f274v.03	op ol l? 71 44 75 on c…	mono[e?]xecutaro[n?]
 f274v.04	55 56 63 et 78 up 63 …	hahechoestomucho[?]
@@ -80,7 +80,7 @@ f274v.10	an y v 30 e 75 36 ep 3…	rasyfaltademe[l?]
 f274v.11	ot en ud 3 78 36 et 75 3…	osresultodeesta[l?]
 f274v.12	ir 46 5 42 17 55 51 9 ed …	ligenciahauerse[?]
 f274v.13	17 74 y 75 38 p ec 9 4…	aiustadoayer[m?]
-f274v.14	ar 40 ad 36 2? eb 75 2…	lacasade[r?]enta[r?]
+f274v.14	ar 40 ad 36 r eb 75 il	lacasadezentani
 f274v.15	38 y ip 3 et 44 38 10 …	dosmilescudos[?]
 f274v.16	ed it am 45 y 4? ac y …	seispagas[m?]yas[?]
 f274v.17	x an y 50 c 43 l? et 76 u…	trasuanco[e?]este[e?]

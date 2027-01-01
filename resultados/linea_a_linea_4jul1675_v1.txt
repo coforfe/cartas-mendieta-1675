@@ -261,13 +261,13 @@ f274r.22
   clave:   ueyenmipresencia
   lectura: V.E. y en mi presencia
 f274r.23
-  signos:  37 6 «200»? sg_theta om … z? 7 en od
-  clave:   dio«200»parapo[?][r?]preso
-  lectura: dió «200» para [...] [pres-
+  signos:  37 6 «200»? sg_theta om el? z? 7 en od
+  clave:   dio«200»parapo[ne?][r?]preso
+  lectura: dió «200» para [poner] preso
 f274v.01
-  signos:  8? p 20: 17 or l? od 36 …
-  clave:   [q?]aDonalo[e?]sode[?]
-  lectura: to] a Don [Alonso] de ⟨?⟩
+  signos:  ~8 p 20: 17 or l? od 36 …
+  clave:   [?]aDonalo[e?]sode[?]
+  lectura: ⟨?⟩ a Don [Alonso] de ⟨?⟩
 f274v.02
   signos:  17 47? ar z on 5 38 5 4…
   clave:   a[gi?]larrondon[m?]
@@ -317,9 +317,9 @@ f274v.13
   clave:   aiustadoayer[m?]
   lectura: ajustado ayer [con]
 f274v.14
-  signos:  ar 40 ad 36 2? eb 75 2…
-  clave:   lacasade[r?]enta[r?]
-  lectura: la casa de [... 2]
+  signos:  ar 40 ad 36 r eb 75 il
+  clave:   lacasadezentani
+  lectura: la casa de Zentani
 f274v.15
   signos:  38 y ip 3 et 44 38 10 …
   clave:   dosmilescudos[?]

@@ -1,13 +1,12 @@
 signo	valor_v9d	8may1675	4jul1675
 1	mu	1	1
-2	r	1	4
+2	r	1	2
 3	l	19	8
 3^a	l	0	1
 4	m	3	4
 5	n	32	21
 6	o	12	15
 7	p	15	13
-8	q	0	1
 9	r	8	18
 10	s	9	10
 11	t	1	0
@@ -96,7 +95,7 @@ eb	en	20	28
 ec	ye	0	1
 ed	se	12	28
 ed^f	se	1	0
-el	ne	2	1
+el	ne	2	2
 em	pe	3	5
 en	re	20	27
 ep	me	6	9
@@ -105,7 +104,7 @@ et	es	27	25
 f	que	11	22
 ib	in	3	3
 id	si	9	15
-il	ni	2	4
+il	ni	2	5
 im	pi	0	1
 in	ri	6	5
 ip	mi	11	8
@@ -127,7 +126,7 @@ op	mo	3	7
 or	lo	7	10
 ot	os	2	2
 p	a	0	21
-r	z	1	0
+r	z	1	1
 sg_bigD	(nulo)	0	1
 sg_dbar	(nulo)	0	4
 sg_theta	para	5	5
@@ -151,3 +150,4 @@ v	y	10	21
 x	t	3	8
 y	s	45	35
 z	r	10	8
+~8	(sin valor)	0	1
