@@ -74,6 +74,6 @@ In 1675 the Franco-Dutch War was still going on. Spain was allied with the Dutch
 
 - Documents: Biblioteca Nacional de España, Mss/2414. The images were seen in its online viewer; they are not reproduced here.
 - Key v9d of `condestable1675`: **Andrew Beling**, in [Cyphersolver](https://github.com/dbourdeau/cyphersolver) (`targets/condestable1675`, commit `82c0fe3`, 27 December 2026). The letter model of the control test uses his readings of letters 2414n089 and 2414n073.
-- Work by coforfe with the help of Claude (Anthropic). Sent to Cyphersolver: issue pending.
+- Work by coforfe with the help of Claude (Anthropic). Sent to Cyphersolver: [issue #5925](https://github.com/dbourdeau/cyphersolver/issues/5925).
 - Licence: code, MIT ([LICENSE](LICENSE)); texts, transcriptions and tables, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Other letters in the series: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).

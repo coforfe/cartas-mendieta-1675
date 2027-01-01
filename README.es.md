@@ -74,6 +74,6 @@ En 1675 seguía la guerra de Holanda. España era aliada de las Provincias Unida
 
 - Documentos: Biblioteca Nacional de España, Mss/2414. Las imágenes se vieron en su visor en línea; no se reproducen aquí.
 - Clave v9d de `condestable1675`: **Andrew Beling**, en [Cyphersolver](https://github.com/dbourdeau/cyphersolver) (`targets/condestable1675`, commit `82c0fe3`, 27 de diciembre de 2026). El modelo de letras de la prueba de control usa sus lecturas de las cartas 2414n089 y 2414n073.
-- Trabajo de coforfe con ayuda de Claude (Anthropic). Enviado a Cyphersolver: aviso pendiente.
+- Trabajo de coforfe con ayuda de Claude (Anthropic). Enviado a Cyphersolver: [aviso #5925](https://github.com/dbourdeau/cyphersolver/issues/5925).
 - Licencia: código, MIT ([LICENSE](LICENSE)); textos, transcripciones y tablas, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Otras cartas de la serie: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).
