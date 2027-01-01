@@ -27,3 +27,5 @@
 (bits por letra; más cerca de cero es más parecido al castellano del modelo)
 
 Se cumple lo que contaba como éxito: la clave real supera a las 200 tablas en las dos cartas y queda al nivel del control positivo.
+
+**Repetida el 1-1-2027**, tras los cuatro cambios de la copia de julio en `transcripcion/decisiones.tsv` (f. 274r, renglón 23, y f. 274v, renglones 1 y 14): 4-7-1675, 1.663 letras; clave real −3,829; barajadas, mediana −4,304 y máxima −4,060; 0 de 200. La carta de mayo no cambia. El archivo `prueba_control_v1.txt` ya da estas cifras; la tabla de arriba es la de la primera ejecución.
